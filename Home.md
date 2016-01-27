@@ -6,4 +6,4 @@ This is an extension of a school project for *Polytech Marseille*.
 
 ## API
 
-*Coming soon.*
+- [IO](wiki/IO-API) Handles operations onto files
