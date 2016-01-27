@@ -1,10 +1,8 @@
-# IO API
-
 This module handles operations onto files.
 
 It is used to read from file and write to file. An important part is that it is able to write and read one bit at a time in a seamless way for other module.
 
-## Reading
+# Reading
 
 The module reads from file `./input.file`
 
@@ -43,7 +41,7 @@ int delete_reader()
 Return `1` on error, `0` otherwise.
 
 
-## Writing
+# Writing
 
 The module writes to file `./output.file`
 
