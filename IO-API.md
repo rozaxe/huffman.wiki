@@ -4,7 +4,7 @@ It is used to read from file and write to file. An important part is that it is 
 
 # Reading
 
-The module reads from file `./input.file`
+By default, the module reads from `./input.file`
 
 At the begining, the following function must be called to initialize reading.
 
@@ -40,10 +40,22 @@ int delete_reader()
 
 Return `1` on error, `0` otherwise.
 
+---
+
+Set filename of input file to open
+``` c
+void set_input(char*);
+```
+
+``` c
+char* get_input();
+```
+> Return input filename
+
 
 # Writing
 
-The module writes to file `./output.file`
+By default, the module writes to `./output.file`
 
 At the begining, the following function must be called to initialize writing.
 
@@ -83,4 +95,14 @@ int delete_writer()
 
 > Return `1` on error, `0` otherwise.
 
+---
 
+Set filename of output file to open
+``` c
+void set_output(char*);
+```
+
+``` c
+char* get_output();
+```
+> Return output filename
